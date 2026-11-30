@@ -3690,22 +3690,20 @@
     "views": 1871733
   },
   "5947|FX戦士くるみちゃん|OP1|FX戦士くるみちゃん|福賀くるみ（CV：鈴木愛奈）": {
-    "anime_channel": "KADOKAWAanime",
-    "anime_secondary_tried": true,
-    "anime_url": "https://www.youtube.com/watch?v=7rxIZ3z0S4s",
-    "anime_views": 2045147,
-    "channel": "KADOKAWAanime",
-    "searched_at": "2026-11-22T09:00:42",
-    "title": "TVアニメ「FX戦士くるみちゃん」ノンクレジットオープニング|歌：福賀くるみ（CV：鈴木愛奈）【2026年10月1日放送開始!】FX Fighter Kurumi-chan OpeningMovie",
-    "url": "https://www.youtube.com/watch?v=OiQo6YyJ_pM",
-    "views": 1840376
+    "anime_channel": "",
+    "anime_url": "",
+    "anime_views": "",
+    "channel": "",
+    "searched_at": "2026-11-30T09:00:19",
+    "url": "",
+    "views": ""
   },
   "5947|PSYREN -サイレン-|ED1|ICARUS|Who-ya Extended": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:42",
+    "searched_at": "2026-11-30T09:00:39",
     "url": "",
     "views": ""
   },
@@ -3791,7 +3789,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:22",
+    "searched_at": "2026-11-30T09:00:17",
     "url": "",
     "views": ""
   },
@@ -3844,7 +3842,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:33",
+    "searched_at": "2026-11-30T09:01:36",
     "url": "",
     "views": ""
   },
@@ -3864,7 +3862,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:36",
+    "searched_at": "2026-11-30T09:01:39",
     "url": "",
     "views": ""
   },
@@ -3906,7 +3904,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:56",
+    "searched_at": "2026-11-30T09:01:57",
     "url": "",
     "views": ""
   },
@@ -4036,7 +4034,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:18",
+    "searched_at": "2026-11-30T09:00:13",
     "url": "",
     "views": ""
   },
@@ -4100,7 +4098,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:32",
+    "searched_at": "2026-11-30T09:00:30",
     "url": "",
     "views": ""
   },
@@ -4109,7 +4107,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:28",
+    "searched_at": "2026-11-30T09:00:26",
     "url": "",
     "views": ""
   },
@@ -4151,25 +4149,27 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:25",
+    "searched_at": "2026-11-30T09:01:19",
     "url": "",
     "views": ""
   },
   "5947|ダイヤのA actⅡ -Second Season- 第2クール|ED2|ROAD TO BE BLUE|OxT": {
     "anime_channel": "",
+    "anime_secondary_tried": true,
     "anime_url": "",
     "anime_views": "",
-    "channel": "",
-    "searched_at": "2026-11-28T09:01:29",
-    "url": "",
-    "views": ""
+    "channel": "OxT - Topic",
+    "searched_at": "2026-11-30T09:01:33",
+    "title": "Go EXCEED!!-OxT ver.-",
+    "url": "https://www.youtube.com/watch?v=KcyPlibCru0",
+    "views": 81833
   },
   "5947|ダイヤのA actⅡ -Second Season- 第2クール|OP1|Let's Go Crazy|Baby Canta": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:17",
+    "searched_at": "2026-11-30T09:01:12",
     "url": "",
     "views": ""
   },
@@ -4178,7 +4178,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:22",
+    "searched_at": "2026-11-30T09:01:16",
     "url": "",
     "views": ""
   },
@@ -4187,7 +4187,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:08",
+    "searched_at": "2026-11-30T09:01:04",
     "url": "",
     "views": ""
   },
@@ -4196,7 +4196,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:05",
+    "searched_at": "2026-11-30T09:01:01",
     "url": "",
     "views": ""
   },
@@ -4249,7 +4249,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:47",
+    "searched_at": "2026-11-30T09:01:49",
     "url": "",
     "views": ""
   },
@@ -4310,12 +4310,14 @@
   },
   "5947|フールナイト|ED1|息|Nowlu": {
     "anime_channel": "",
+    "anime_secondary_tried": true,
     "anime_url": "",
     "anime_views": "",
-    "channel": "",
-    "searched_at": "2026-11-28T09:02:07",
-    "url": "",
-    "views": ""
+    "channel": "Nowlu Official Channel",
+    "searched_at": "2026-11-30T09:02:28",
+    "title": "息",
+    "url": "https://www.youtube.com/watch?v=8VWKS0zOX8Y",
+    "views": 8017
   },
   "5947|フールナイト|OP1|Shake! spit out|Tempalay": {
     "anime_channel": "Bandai Namco Filmworks Channel",
@@ -4399,7 +4401,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:02:12",
+    "searched_at": "2026-11-30T09:02:34",
     "url": "",
     "views": ""
   },
@@ -4507,7 +4509,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:59",
+    "searched_at": "2026-11-30T09:02:00",
     "url": "",
     "views": ""
   },
@@ -4723,7 +4725,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:45",
+    "searched_at": "2026-11-30T09:00:42",
     "url": "",
     "views": ""
   },
@@ -4842,7 +4844,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:02:21",
+    "searched_at": "2026-11-30T09:02:43",
     "url": "",
     "views": ""
   },
@@ -4862,7 +4864,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:25",
+    "searched_at": "2026-11-30T09:00:22",
     "url": "",
     "views": ""
   },
@@ -4948,7 +4950,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:54",
+    "searched_at": "2026-11-30T09:00:50",
     "url": "",
     "views": ""
   },
@@ -5076,7 +5078,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:01:00",
+    "searched_at": "2026-11-30T09:00:56",
     "url": "",
     "views": ""
   },
@@ -5085,7 +5087,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:57",
+    "searched_at": "2026-11-30T09:00:53",
     "url": "",
     "views": ""
   },
@@ -5116,7 +5118,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:51",
+    "searched_at": "2026-11-30T09:00:47",
     "url": "",
     "views": ""
   },
@@ -5125,7 +5127,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:00:48",
+    "searched_at": "2026-11-30T09:00:44",
     "url": "",
     "views": ""
   },
@@ -5361,7 +5363,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:02:18",
+    "searched_at": "2026-11-30T09:02:40",
     "url": "",
     "views": ""
   },
@@ -5414,7 +5416,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:02:15",
+    "searched_at": "2026-11-30T09:02:37",
     "url": "",
     "views": ""
   },
@@ -5434,7 +5436,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:56",
+    "searched_at": "2026-11-30T09:04:51",
     "url": "",
     "views": ""
   },
@@ -5443,7 +5445,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:03",
+    "searched_at": "2026-11-30T09:04:03",
     "url": "",
     "views": ""
   },
@@ -5452,7 +5454,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:02:57",
+    "searched_at": "2026-11-30T09:03:58",
     "url": "",
     "views": ""
   },
@@ -5472,7 +5474,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:43",
+    "searched_at": "2026-11-30T09:05:57",
     "url": "",
     "views": ""
   },
@@ -5492,7 +5494,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:47",
+    "searched_at": "2026-11-30T09:04:43",
     "url": "",
     "views": ""
   },
@@ -5501,7 +5503,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:42",
+    "searched_at": "2026-11-30T09:04:38",
     "url": "",
     "views": ""
   },
@@ -5510,7 +5512,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:04",
+    "searched_at": "2026-11-30T09:05:21",
     "url": "",
     "views": ""
   },
@@ -5519,7 +5521,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:11",
+    "searched_at": "2026-11-30T09:05:27",
     "url": "",
     "views": ""
   },
@@ -5528,7 +5530,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:08",
+    "searched_at": "2026-11-30T09:05:25",
     "url": "",
     "views": ""
   },
@@ -5559,7 +5561,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:14",
+    "searched_at": "2026-11-30T09:05:30",
     "url": "",
     "views": ""
   },
@@ -5568,7 +5570,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:27",
+    "searched_at": "2026-11-30T09:05:41",
     "url": "",
     "views": ""
   },
@@ -5577,7 +5579,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:24",
+    "searched_at": "2026-11-30T09:05:39",
     "url": "",
     "views": ""
   },
@@ -5597,25 +5599,27 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:51",
+    "searched_at": "2026-11-30T09:06:17",
     "url": "",
     "views": ""
   },
   "6212|ペンと手錠と事実婚|OP1|未解決で、ロマンスで。|水瀬いのり": {
     "anime_channel": "",
+    "anime_secondary_tried": true,
     "anime_url": "",
     "anime_views": "",
-    "channel": "",
-    "searched_at": "2026-11-28T09:04:48",
-    "url": "",
-    "views": ""
+    "channel": "水瀬いのり",
+    "searched_at": "2026-11-30T09:06:14",
+    "title": "水瀬いのり「リフローレセンス」ライブ映像（Inori Minase OPEN AIR LIVE 2026 Summer Challenger）",
+    "url": "https://www.youtube.com/watch?v=XZVRV0sKyjE",
+    "views": 94057
   },
   "6212|ワンパンマン 第3期 第2クール|ED1|そこに有る灯り|古川慎": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:05:28",
+    "searched_at": "2026-11-30T09:07:07",
     "url": "",
     "views": ""
   },
@@ -5624,7 +5628,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:05:33",
+    "searched_at": "2026-11-30T09:07:12",
     "url": "",
     "views": ""
   },
@@ -5644,7 +5648,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:05:19",
+    "searched_at": "2026-11-30T09:06:58",
     "url": "",
     "views": ""
   },
@@ -5664,7 +5668,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:06",
+    "searched_at": "2026-11-30T09:04:06",
     "url": "",
     "views": ""
   },
@@ -5673,7 +5677,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:37",
+    "searched_at": "2026-11-30T09:04:34",
     "url": "",
     "views": ""
   },
@@ -5682,7 +5686,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:54",
+    "searched_at": "2026-11-30T09:06:20",
     "url": "",
     "views": ""
   },
@@ -5691,7 +5695,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:33",
+    "searched_at": "2026-11-30T09:05:47",
     "url": "",
     "views": ""
   },
@@ -5700,25 +5704,27 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:30",
+    "searched_at": "2026-11-30T09:05:44",
     "url": "",
     "views": ""
   },
   "6212|悠久の愚者アズリーの、賢者のすゝめ|ED1|ミライノビジョン|ARCANA PROJECT": {
     "anime_channel": "",
+    "anime_secondary_tried": true,
     "anime_url": "",
     "anime_views": "",
-    "channel": "",
-    "searched_at": "2026-11-28T09:05:12",
-    "url": "",
-    "views": ""
+    "channel": "ARCANA PROJECT Official Channel",
+    "searched_at": "2026-11-30T09:06:52",
+    "title": "【歌割り動画】Fortuna MOON / ARCANA PROJECT",
+    "url": "https://www.youtube.com/watch?v=9PWra3qq4Qk",
+    "views": 2801
   },
   "6212|悠久の愚者アズリーの、賢者のすゝめ|OP1|321 Smiling|岬なこ×sajou no hana": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:05:06",
+    "searched_at": "2026-11-30T09:06:33",
     "url": "",
     "views": ""
   },
@@ -5727,7 +5733,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:23",
+    "searched_at": "2026-11-30T09:04:22",
     "url": "",
     "views": ""
   },
@@ -5736,7 +5742,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:14",
+    "searched_at": "2026-11-30T09:04:13",
     "url": "",
     "views": ""
   },
@@ -5746,21 +5752,21 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "美味しんぼ 公式チャンネル【デジタルリマスター版】",
-    "searched_at": "2026-11-21T09:04:14",
+    "searched_at": "2026-11-30T09:05:13",
     "title": "TVアニメ『新 美味しんぼ』メインPV | 美味しんぼ",
     "url": "https://www.youtube.com/watch?v=K7DZiGev_8I",
-    "views": 702156
+    "views": 1074612
   },
   "6212|新 美味しんぼ|OP1|PROMISE ME|牧野由依": {
-    "anime_channel": "",
+    "anime_channel": "アニメのウェブ配信 Anime web",
     "anime_secondary_tried": true,
-    "anime_url": "",
-    "anime_views": "",
+    "anime_url": "https://www.youtube.com/watch?v=bl2gxOw4x1w",
+    "anime_views": 85,
     "channel": "美味しんぼ 公式チャンネル【デジタルリマスター版】",
-    "searched_at": "2026-11-21T09:04:01",
+    "searched_at": "2026-11-30T09:05:01",
     "title": "TVアニメ『新 美味しんぼ』ティザーPV | 美味しんぼ",
     "url": "https://www.youtube.com/watch?v=Hs1AlE91RYQ",
-    "views": 1246735
+    "views": 1258835
   },
   "6212|気になってる人が男じゃなかった|OP1|Breed|Nirvana": {
     "anime_channel": "",
@@ -5778,43 +5784,47 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:02:49",
+    "searched_at": "2026-11-30T09:03:50",
     "url": "",
     "views": ""
   },
   "6212|異世界マンチキン ―HP1 のままで最強最速ダンジョン攻略―|OP1|賽|LIL LEAGUE": {
     "anime_channel": "",
+    "anime_secondary_tried": true,
     "anime_url": "",
     "anime_views": "",
-    "channel": "",
-    "searched_at": "2026-11-28T09:02:43",
-    "url": "",
-    "views": ""
+    "channel": "LIL LEAGUE",
+    "searched_at": "2026-11-30T09:03:45",
+    "title": "LIL LEAGUE '賽' LyricVideo",
+    "url": "https://www.youtube.com/watch?v=6mXhImjN_sc",
+    "views": 42665
   },
   "6212|異世界転生騒動記|ED1|Brand new day|ときのそら": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:02:35",
+    "searched_at": "2026-11-30T09:03:17",
     "url": "",
     "views": ""
   },
   "6212|異世界転生騒動記|OP1|異世界|Maverick Mom": {
     "anime_channel": "",
+    "anime_secondary_tried": true,
     "anime_url": "",
     "anime_views": "",
-    "channel": "",
-    "searched_at": "2026-11-28T09:02:26",
-    "url": "",
-    "views": ""
+    "channel": "Maverick Mom メイブリックマム",
+    "searched_at": "2026-11-30T09:03:10",
+    "title": "徒花",
+    "url": "https://www.youtube.com/watch?v=2LdLR-uFKpU",
+    "views": 242408
   },
   "6212|真･侍伝 YAIBA 第2期 かぐや編|OP1|CHASE!|CHiCO with HoneyWorks": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:59",
+    "searched_at": "2026-11-30T09:05:16",
     "url": "",
     "views": ""
   },
@@ -5856,7 +5866,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:03:33",
+    "searched_at": "2026-11-30T09:04:31",
     "url": "",
     "views": ""
   },
@@ -5876,7 +5886,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:05:03",
+    "searched_at": "2026-11-30T09:06:30",
     "url": "",
     "views": ""
   },
@@ -5885,7 +5895,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-11-28T09:04:59",
+    "searched_at": "2026-11-30T09:06:26",
     "url": "",
     "views": ""
   }

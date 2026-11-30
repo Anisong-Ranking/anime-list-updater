@@ -1,5 +1,18 @@
 # 更新履歴
 
+## 2026-11-30
+
+### 新規アニメ (1 件)
+- [2027春アニメ] 劇場版 陰の実力者になりたくて！ 残響編
+
+### 新規YouTube動画発見 (6 件)
+- [ダイヤのA actⅡ -Second Season- 第2クール] ED2 「ROAD TO BE BLUE」OxT → OxT - Topic https://www.youtube.com/watch?v=KcyPlibCru0
+- [フールナイト] ED1 「息」Nowlu → Nowlu Official Channel https://www.youtube.com/watch?v=8VWKS0zOX8Y
+- [異世界転生騒動記] OP1 「異世界」Maverick Mom → Maverick Mom メイブリックマム https://www.youtube.com/watch?v=2LdLR-uFKpU
+- [異世界マンチキン ―HP1 のままで最強最速ダンジョン攻略―] OP1 「賽」LIL LEAGUE → LIL LEAGUE https://www.youtube.com/watch?v=6mXhImjN_sc
+- [ペンと手錠と事実婚] OP1 「未解決で、ロマンスで。」水瀬いのり → 水瀬いのり https://www.youtube.com/watch?v=XZVRV0sKyjE
+- [悠久の愚者アズリーの、賢者のすゝめ] ED1 「ミライノビジョン」ARCANA PROJECT → ARCANA PROJECT Official Channel https://www.youtube.com/watch?v=9PWra3qq4Qk
+
 ## 2026-11-26
 
 ### 新規YouTube動画発見 (3 件)
