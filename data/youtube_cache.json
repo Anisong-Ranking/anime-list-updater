@@ -1453,7 +1453,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:04:17",
+    "searched_at": "2026-12-03T09:06:11",
     "url": "",
     "views": ""
   },
@@ -1501,7 +1501,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:04:07",
+    "searched_at": "2026-12-03T09:06:02",
     "url": "",
     "views": ""
   },
@@ -5498,7 +5498,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:53",
+    "searched_at": "2026-12-03T09:02:34",
     "url": "",
     "views": ""
   },
@@ -5507,7 +5507,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:00:50",
+    "searched_at": "2026-12-03T09:00:45",
     "url": "",
     "views": ""
   },
@@ -5516,7 +5516,16 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:00:44",
+    "searched_at": "2026-12-03T09:00:39",
+    "url": "",
+    "views": ""
+  },
+  "6212|ねこねこ三国志|主題歌1|人望猫|MHRJ": {
+    "anime_channel": "",
+    "anime_url": "",
+    "anime_views": "",
+    "channel": "",
+    "searched_at": "2026-12-03T09:03:30",
     "url": "",
     "views": ""
   },
@@ -5536,7 +5545,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:57",
+    "searched_at": "2026-12-03T09:04:27",
     "url": "",
     "views": ""
   },
@@ -5546,17 +5555,17 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "TOHO animation",
-    "searched_at": "2026-11-25T09:20:45",
+    "searched_at": "2026-12-03T09:04:18",
     "title": "TVアニメ『ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～』本予告／オープニングテーマ：milet「Sunny」／7月12日(日)23:45よりテレ東系列にて放送開始",
     "url": "https://www.youtube.com/watch?v=nR_vqhD2rGM",
-    "views": 834305
+    "views": 837131
   },
   "6212|ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～|ED1|My Life Story|LINKL PLANET": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:44",
+    "searched_at": "2026-12-03T09:02:15",
     "url": "",
     "views": ""
   },
@@ -5565,7 +5574,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:39",
+    "searched_at": "2026-12-03T09:02:10",
     "url": "",
     "views": ""
   },
@@ -5574,7 +5583,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:01",
+    "searched_at": "2026-12-03T09:02:42",
     "url": "",
     "views": ""
   },
@@ -5583,7 +5592,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:08",
+    "searched_at": "2026-12-03T09:02:48",
     "url": "",
     "views": ""
   },
@@ -5592,7 +5601,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:05",
+    "searched_at": "2026-12-03T09:02:45",
     "url": "",
     "views": ""
   },
@@ -5618,12 +5627,34 @@
     "url": "https://www.youtube.com/watch?v=V4GYSZwuI4U",
     "views": 1108018
   },
+  "6212|デモンズ・クレスト（TV放送）|ED1|ReaL|Soala": {
+    "anime_channel": "Warner Bros. Japan Anime",
+    "anime_secondary_tried": true,
+    "anime_url": "https://www.youtube.com/watch?v=m7emHC81YYY",
+    "anime_views": 22197,
+    "channel": "Warner Bros. Japan Anime",
+    "searched_at": "2026-12-03T09:03:08",
+    "title": "アニメ 『デモンズ・クレスト』ノンクレジットエンディングSoala「ReaL」／\"Devils' Crest\"  ED Movie ”ReaL” by Soala",
+    "url": "https://www.youtube.com/watch?v=m7emHC81YYY",
+    "views": 22197
+  },
+  "6212|デモンズ・クレスト（TV放送）|OP1|シンカ|Ado": {
+    "anime_channel": "Warner Bros. Japan Anime",
+    "anime_secondary_tried": true,
+    "anime_url": "https://www.youtube.com/watch?v=H-QtHcjP0aY",
+    "anime_views": 648309,
+    "channel": "Warner Bros. Japan Anime",
+    "searched_at": "2026-12-03T09:02:58",
+    "title": "アニメ 『デモンズ・クレスト』ノンクレジットオープニング Ado「シンカ」／\"Devils' Crest\"OP Movie ”Shinka” by Ado",
+    "url": "https://www.youtube.com/watch?v=H-QtHcjP0aY",
+    "views": 648309
+  },
   "6212|ハルとゲン ～70歳、はじめての子育て～|ED1|貯金箱みたいな♡ソング|ののちゃん（村方乃々佳）": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:29",
+    "searched_at": "2026-12-03T09:03:32",
     "url": "",
     "views": ""
   },
@@ -5632,7 +5663,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:41",
+    "searched_at": "2026-12-03T09:03:44",
     "url": "",
     "views": ""
   },
@@ -5641,7 +5672,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:38",
+    "searched_at": "2026-12-03T09:03:42",
     "url": "",
     "views": ""
   },
@@ -5661,7 +5692,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:01",
+    "searched_at": "2026-12-03T09:04:31",
     "url": "",
     "views": ""
   },
@@ -5676,12 +5707,30 @@
     "url": "https://www.youtube.com/watch?v=XZVRV0sKyjE",
     "views": 94057
   },
+  "6212|マリッジトキシン 第2期|ED1|GEL|NAQT VANE": {
+    "anime_channel": "",
+    "anime_url": "",
+    "anime_views": "",
+    "channel": "",
+    "searched_at": "2026-12-03T09:05:01",
+    "url": "",
+    "views": ""
+  },
+  "6212|マリッジトキシン 第2期|OP1|ラブプロモーション(feat. Eve)|muque": {
+    "anime_channel": "",
+    "anime_url": "",
+    "anime_views": "",
+    "channel": "",
+    "searched_at": "2026-12-03T09:04:57",
+    "url": "",
+    "views": ""
+  },
   "6212|モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～|主題歌1|魔訶不思議でございます。～mob 2nd|柏木ひなた": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:20",
+    "searched_at": "2026-12-03T09:05:05",
     "url": "",
     "views": ""
   },
@@ -5690,7 +5739,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:33",
+    "searched_at": "2026-12-03T09:05:17",
     "url": "",
     "views": ""
   },
@@ -5710,7 +5759,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:54",
+    "searched_at": "2026-12-03T09:05:48",
     "url": "",
     "views": ""
   },
@@ -5719,27 +5768,27 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:04:00",
+    "searched_at": "2026-12-03T09:05:54",
     "url": "",
     "views": ""
   },
   "6212|ワンパンマン 第3期 第2クール|OP1|Get No Satisfied !|JAM Project feat.BABYMETAL": {
     "anime_channel": "Bandai Namco Filmworks Channel",
     "anime_secondary_tried": true,
-    "anime_url": "https://www.youtube.com/watch?v=Mo6yWVF6Md0",
-    "anime_views": 1229067,
+    "anime_url": "https://www.youtube.com/watch?v=qR6NtzkeqCI",
+    "anime_views": 1568420,
     "channel": "Bandai Namco Filmworks Channel",
-    "searched_at": "2026-11-25T09:21:43",
-    "title": "『ワンパンマン』第3期ノンクレジットOP | One-Punch Man Season 3 OP | JAM Project feat.BABYMETAL - Get No Satisfied !",
-    "url": "https://www.youtube.com/watch?v=Mo6yWVF6Md0",
-    "views": 1229067
+    "searched_at": "2026-12-03T09:05:31",
+    "title": "『ワンパンマン』第2期ノンクレジットOP | One-Punch Man Season 2 Opening | JAM Project - 静寂のアポストル",
+    "url": "https://www.youtube.com/watch?v=qR6NtzkeqCI",
+    "views": 1568420
   },
   "6212|ワンパンマン 第3期 第2クール|OP2|Never Done～最強VS最恐～|JAM Project": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:45",
+    "searched_at": "2026-12-03T09:05:39",
     "url": "",
     "views": ""
   },
@@ -5759,7 +5808,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:00:53",
+    "searched_at": "2026-12-03T09:00:48",
     "url": "",
     "views": ""
   },
@@ -5768,7 +5817,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:24",
+    "searched_at": "2026-12-03T09:01:26",
     "url": "",
     "views": ""
   },
@@ -5777,7 +5826,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:04",
+    "searched_at": "2026-12-03T09:04:34",
     "url": "",
     "views": ""
   },
@@ -5786,7 +5835,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:47",
+    "searched_at": "2026-12-03T09:03:49",
     "url": "",
     "views": ""
   },
@@ -5795,7 +5844,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:44",
+    "searched_at": "2026-12-03T09:03:47",
     "url": "",
     "views": ""
   },
@@ -5815,7 +5864,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:23",
+    "searched_at": "2026-12-03T09:05:07",
     "url": "",
     "views": ""
   },
@@ -5824,7 +5873,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:11",
+    "searched_at": "2026-12-03T09:01:05",
     "url": "",
     "views": ""
   },
@@ -5833,7 +5882,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:01",
+    "searched_at": "2026-12-03T09:00:55",
     "url": "",
     "views": ""
   },
@@ -5864,7 +5913,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:38",
+    "searched_at": "2026-12-03T09:05:22",
     "url": "",
     "views": ""
   },
@@ -5874,17 +5923,17 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "Nirvana",
-    "searched_at": "2026-11-25T09:19:27",
+    "searched_at": "2026-12-03T09:01:55",
     "title": "Nirvana - Breed (Audio)",
     "url": "https://www.youtube.com/watch?v=J6EDW5WFb2M",
-    "views": 9546081
+    "views": 9605178
   },
   "6212|猫と竜 第2期|OP1|ナツメ|春茶": {
     "anime_channel": "",
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:26",
+    "searched_at": "2026-12-03T09:03:25",
     "url": "",
     "views": ""
   },
@@ -5893,7 +5942,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:00:36",
+    "searched_at": "2026-12-03T09:00:31",
     "url": "",
     "views": ""
   },
@@ -5913,7 +5962,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:00:24",
+    "searched_at": "2026-12-03T09:00:19",
     "url": "",
     "views": ""
   },
@@ -5933,7 +5982,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:00:30",
+    "searched_at": "2026-12-03T09:00:25",
     "url": "",
     "views": ""
   },
@@ -5942,7 +5991,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:56",
+    "searched_at": "2026-12-03T09:02:37",
     "url": "",
     "views": ""
   },
@@ -5950,23 +5999,23 @@
     "anime_channel": "KADOKAWAanime",
     "anime_secondary_tried": true,
     "anime_url": "https://www.youtube.com/watch?v=X6R__ZiTM2Y",
-    "anime_views": 343183,
+    "anime_views": 459962,
     "channel": "KADOKAWAanime",
-    "searched_at": "2026-11-25T09:19:46",
+    "searched_at": "2026-12-03T09:02:25",
     "title": "【結界師の一輪華】メインPV｜OP主題歌 なにわ男子『一輪華』",
     "url": "https://www.youtube.com/watch?v=X6R__ZiTM2Y",
-    "views": 343183
+    "views": 459962
   },
   "6212|茉莉花官吏伝|OP1|花噺|KANA-BOON": {
     "anime_channel": "KADOKAWAanime",
     "anime_secondary_tried": true,
     "anime_url": "https://www.youtube.com/watch?v=7ja8PqzctBg",
-    "anime_views": 261427,
+    "anime_views": 275887,
     "channel": "KADOKAWAanime",
-    "searched_at": "2026-11-25T09:21:25",
+    "searched_at": "2026-12-03T09:04:53",
     "title": "TVアニメ『茉莉花官吏伝』メインPV第1弾｜OPテーマ：KANA-BOON「花噺」【2027年1月放送開始】",
     "url": "https://www.youtube.com/watch?v=7ja8PqzctBg",
-    "views": 261427
+    "views": 275887
   },
   "6212|雑用付与術師が自分の最強に気付くまで|OP1|Ecstatic Buffer|LiSA": {
     "anime_channel": "",
@@ -5984,7 +6033,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:16",
+    "searched_at": "2026-12-03T09:03:16",
     "url": "",
     "views": ""
   },
@@ -5993,7 +6042,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:02:12",
+    "searched_at": "2026-12-03T09:03:12",
     "url": "",
     "views": ""
   },
@@ -6002,7 +6051,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:21",
+    "searched_at": "2026-12-03T09:01:23",
     "url": "",
     "views": ""
   },
@@ -6010,12 +6059,12 @@
     "anime_channel": "アニプレックス チャンネル",
     "anime_secondary_tried": false,
     "anime_url": "https://www.youtube.com/watch?v=ECavMtVCB08",
-    "anime_views": 281501,
+    "anime_views": 284769,
     "channel": "アニプレックス チャンネル",
-    "searched_at": "2026-11-25T09:18:41",
+    "searched_at": "2026-12-03T09:01:14",
     "title": "劇場先行版『風を継ぐもの -はじまり-』予告映像",
     "url": "https://www.youtube.com/watch?v=ECavMtVCB08",
-    "views": 281501
+    "views": 284769
   },
   "6212|魔入りました！入間くん if Episode of 魔フィア|OP1|アングラ|Gero": {
     "anime_channel": "NHK アニメ",
@@ -6033,7 +6082,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:15",
+    "searched_at": "2026-12-03T09:04:44",
     "url": "",
     "views": ""
   },
@@ -6042,7 +6091,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:03:10",
+    "searched_at": "2026-12-03T09:04:40",
     "url": "",
     "views": ""
   },
@@ -6051,7 +6100,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:34",
+    "searched_at": "2026-12-03T09:02:05",
     "url": "",
     "views": ""
   },
@@ -6060,7 +6109,7 @@
     "anime_url": "",
     "anime_views": "",
     "channel": "",
-    "searched_at": "2026-12-02T09:01:29",
+    "searched_at": "2026-12-03T09:02:00",
     "url": "",
     "views": ""
   }

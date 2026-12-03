@@ -1,5 +1,15 @@
 # 更新履歴
 
+## 2026-12-03
+
+### 新規アニメ (2 件)
+- [2027冬アニメ] デモンズ・クレスト（TV放送）
+- [2027冬アニメ] ねこねこ三国志
+
+### 新規YouTube動画発見 (2 件)
+- [デモンズ・クレスト（TV放送）] OP1 「シンカ」Ado → Warner Bros. Japan Anime https://www.youtube.com/watch?v=H-QtHcjP0aY
+- [デモンズ・クレスト（TV放送）] ED1 「ReaL」Soala → Warner Bros. Japan Anime https://www.youtube.com/watch?v=m7emHC81YYY
+
 ## 2026-12-02
 
 ### 新規アニメ (1 件)
