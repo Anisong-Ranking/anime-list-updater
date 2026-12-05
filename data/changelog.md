@@ -1,5 +1,14 @@
 # 更新履歴
 
+## 2026-12-05
+
+### 新規アニメ (1 件)
+- [2027春アニメ] 楠木さんは高校デビューに失敗している
+
+### 新規YouTube動画発見 (2 件)
+- [メラ×デス 死神と僕の異常な恋] OP1 「Zer0 Grav1ty」Midnight Grand Orchestra feat.「•••••• -」 → 【モンスト】ストライクワールド公式 https://www.youtube.com/watch?v=2RWXwvhXWNs
+- [ラーメン赤猫 其の二] ED1 「Akari.」Hana Hope → Hana Hope https://www.youtube.com/watch?v=ChV0QVxAOHk
+
 ## 2026-12-04
 
 ### 新規アニメ (3 件)
