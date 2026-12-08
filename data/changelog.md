@@ -1,5 +1,21 @@
 # 更新履歴
 
+## 2026-12-08
+
+### 新規アニメ (3 件)
+- [2027春アニメ] 千恋＊万花
+- [2027冬アニメ] メタルカードボット
+- [2027春アニメ] Maiden Blood
+
+### 削除アニメ (2 件)
+- [2026秋アニメ] ガールズ＆パンツァー 最終章 第5話
+- [2026秋アニメ] どこよりも遠い場所にいる君へ
+
+### 新規YouTube動画発見 (3 件)
+- [すだちの魔王城] OP1 「青春曜日」Mega Shinnosuke → 【公式】TVアニメ『すだちの魔王城』 https://www.youtube.com/watch?v=zhjpTiaaC8U
+- [MURCIÉLAGO-ムルシエラゴ-] ED1 「CRUSH'EM ALL」EMNW → NBCUniversal Anime/Music https://www.youtube.com/watch?v=czQWCB1WHAc
+- [ワンパンマン 第3期 第2クール] ED1 「そこに有る灯り」古川慎 → Bandai Namco Filmworks Channel https://www.youtube.com/watch?v=DsWsyXCv8bQ
+
 ## 2026-12-05
 
 ### 新規アニメ (1 件)
