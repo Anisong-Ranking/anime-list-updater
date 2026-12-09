@@ -1,5 +1,14 @@
 # 更新履歴
 
+## 2026-12-09
+
+### 新規アニメ (1 件)
+- [2027冬アニメ] カードファイト!! ヴァンガード ベールリフト
+
+### 新規YouTube動画発見 (2 件)
+- [ブレス] OP1 「ぶんしゃからか」tuki. → tuki.(17) https://www.youtube.com/watch?v=NffeFmn0vvQ
+- [魔入りました！入間くん if Episode of 魔フィア] ED1 「Target & Iris」Billyrrom → NHKエンタープライズ アニメーション https://www.youtube.com/watch?v=wFKEEKfWr9M
+
 ## 2026-12-08
 
 ### 新規アニメ (3 件)
