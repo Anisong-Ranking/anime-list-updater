@@ -1,5 +1,11 @@
 # 更新履歴
 
+## 2026-12-11
+
+### 新規YouTube動画発見 (2 件)
+- [カードファイト!! ヴァンガード ベールリフト] OP1 「シルベール」FAKE TYPE. → ヴァンガードチャンネル【TVアニメ「Divinez 運命星戦編」配信中!】 https://www.youtube.com/watch?v=_P7UZTvGkN8
+- [カードファイト!! ヴァンガード ベールリフト] ED1 「Believe in my existence」RAISE A SUILEN → ヴァンガードチャンネル【TVアニメ「Divinez 運命星戦編」配信中!】 https://www.youtube.com/watch?v=_P7UZTvGkN8
+
 ## 2026-12-10
 
 ### 新規アニメ (2 件)
