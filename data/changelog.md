@@ -1,5 +1,12 @@
 # 更新履歴
 
+## 2026-12-12
+
+### 新規YouTube動画発見 (3 件)
+- [赤ずきん、旅の途中で死体と出会う。] ED1 「Trick and Treat」harmoe → harmoeオフィシャルYouTubeチャンネル https://www.youtube.com/watch?v=hDMEfoEHh3w
+- [ヒストリエ] OP1 「真っ白」ヨルシカ → ヨルシカ / n-buna Official https://www.youtube.com/watch?v=J5-NUv2fNtk
+- [ふつつかな悪女ではございますが～雛宮蝶鼠とりかえ伝～ 第2クール] OP2 「My SiStar」yama → TOHO animation https://www.youtube.com/watch?v=XSNbpXDBms0
+
 ## 2026-12-11
 
 ### 新規YouTube動画発見 (2 件)
