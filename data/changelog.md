@@ -1,5 +1,22 @@
 # 更新履歴
 
+## 2026-12-15
+
+### 新規アニメ (3 件)
+- [2027春アニメ] すみだペンギン恋愛白書
+- [2027冬アニメ] 闇芝居 十八期
+- [2027春アニメ] 税金で買った本
+
+### 削除アニメ (2 件)
+- [2026秋アニメ] BanG Dream! Ave Mujica prima aurora
+- [2026秋アニメ] 青春ブタ野郎はディアフレンドの夢を見ない
+
+### 新規YouTube動画発見 (4 件)
+- [すだちの魔王城] ED1 「超快晴コンティニュー！！」大空スバル → 【公式】TVアニメ『すだちの魔王城』 https://www.youtube.com/watch?v=zhjpTiaaC8U
+- [ふつつかな悪女ではございますが～雛宮蝶鼠とりかえ伝～ 第2クール] ED1 「ホウキボシ」ロクデナシ → TOHO animation https://www.youtube.com/watch?v=T3gqwRlME5Q
+- [茉莉花官吏伝] ED1 「諦めの悪い星」さらさ → KADOKAWAanime https://www.youtube.com/watch?v=KM5nCIwvmbQ
+- [業物語 かれんオウガ] 主題歌1 「シェルター」紫今 → 紫 今 - ムラサキ イマ https://www.youtube.com/watch?v=f61W92R_g60
+
 ## 2026-12-12
 
 ### 新規YouTube動画発見 (3 件)
