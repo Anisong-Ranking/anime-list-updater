@@ -1,5 +1,17 @@
 # 更新履歴
 
+## 2026-12-16
+
+### 新規アニメ (3 件)
+- [2027春アニメ] 望まぬ不死の冒険者Ⅱ
+- [2027冬アニメ] 望まぬ不死の冒険者（再放送）
+- [2027冬アニメ] パックマン ふわふわふれんず
+
+### 新規YouTube動画発見 (3 件)
+- [シャングリラ・フロンティア 3rd season] OP1 「THE WAY OF THE WOLF」ポルノグラフィティ → TVアニメ「シャングリラ・フロンティア」公式 https://www.youtube.com/watch?v=r9DnqHnNDh4
+- [シャングリラ・フロンティア 3rd season] ED1 「Laggy」HALVES → TVアニメ「シャングリラ・フロンティア」公式 https://www.youtube.com/watch?v=r9DnqHnNDh4
+- [真･侍伝 YAIBA 第2期 かぐや編] ED1 「花も団子も後回し」HoneyWorks meets 兎田ぺこら → ShoProアニメチャンネル https://www.youtube.com/watch?v=GkILDHkfk0o
+
 ## 2026-12-15
 
 ### 新規アニメ (3 件)
