@@ -1,5 +1,14 @@
 # 更新履歴
 
+## 2026-12-17
+
+### 新規アニメ (2 件)
+- [2027春アニメ] 重兵装型女子高生
+- [2027春アニメ] デジモンアオノアカシ
+
+### 新規YouTube動画発見 (1 件)
+- [地雷なんですか？地原さん] OP1 「曖昧マイン」地原舞（CV.鈴代紗弓） → KING AMUSEMENT CREATIVE official channel https://www.youtube.com/watch?v=3hzIC5pJsuc
+
 ## 2026-12-16
 
 ### 新規アニメ (3 件)
