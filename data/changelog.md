@@ -1,5 +1,14 @@
 # 更新履歴
 
+## 2026-12-18
+
+### 新規アニメ (2 件)
+- [2027春アニメ] 最強魔法師の隠遁計画
+- [2027冬アニメ] CHERRY AND VIRGIN
+
+### 新規YouTube動画発見 (1 件)
+- [スピリットサークル] OP1 「ZendaiMimon」Girls Archives. → Girls Archives. https://www.youtube.com/watch?v=CJtCiNVzfIE
+
 ## 2026-12-17
 
 ### 新規アニメ (2 件)
