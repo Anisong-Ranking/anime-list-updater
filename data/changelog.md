@@ -1,5 +1,48 @@
 # 更新履歴
 
+## 2026-12-25
+
+### 新規アニメ (14 件)
+- [2027春アニメ] 薬屋のひとりごと 第3期 第2クール
+- [2027春アニメ] ハイキュー!! VS 小さな巨人
+- [2027春アニメ] アオアシ Season2 第2クール
+- [2027春アニメ] 桃源暗鬼 ～日光・華厳の滝編～ 第2クール
+- [2027春アニメ] 新こちら葛飾区亀有公園前派出所
+- [2027冬アニメ] PUI PUI モルカー 特別エピソード「スペシャルケーキはどこ？」
+- [2027冬アニメ] 鉄火ノ超理人 メシアガレイド
+- [2027冬アニメ] えぶりでいホスト Season2
+- [2027冬アニメ] もういっぽん！（再放送）
+- [2027冬アニメ] ひだまりスケッチ（再放送）
+- [2027春アニメ] 推しの一途すぎる執着を、私はまだ知らない
+- [2027春アニメ] 怪獣８号（再放送）
+- [2027春アニメ] 7人の眠り姫
+- [2027春アニメ] THE CROW -楚烏-
+
+### 削除アニメ (3 件)
+- [2026秋アニメ] メイドインアビス 目覚める神秘
+- [2027冬アニメ] えぶりでいホスト 続編
+- [2026秋アニメ] 劇場版 前橋ウィッチーズ ～魔女見習いのエモエモリーズ～
+
+### 新規YouTube動画発見 (18 件)
+- [あかね噺 第2期] OP1 「魅せられてしまった」SUPER BEAVER → tv asahi  animation YouTubeチャンネル https://www.youtube.com/watch?v=xTfYOaa6gck
+- [あかね噺 第2期] ED1 「ひとに」SUPER BEAVER → tv asahi  animation YouTubeチャンネル https://www.youtube.com/watch?v=xTfYOaa6gck
+- [えぶりでいホスト Season2] 主題歌1 「KA・BU・KI 舞踏会」えぶホス Players → アニメ『えぶりでいホスト』公式 https://www.youtube.com/watch?v=FBkn7FcUqV4
+- [結界師の一輪華] ED1 「恋してる、feat.ダズビー,神山羊」MAISONdes → KADOKAWAanime https://www.youtube.com/watch?v=9M6Cojmg67g
+- [虎鶫 -TSUGUMI PROJECT-] OP1 「SHIMA」Mili → Mili https://www.youtube.com/watch?v=dUThbdoat00
+- [BanG Dream! MyGO!!!!! // Ave Mujica] OP1 「いじわる」MyGO!!!!! → BanG Dream Channel☆ https://www.youtube.com/watch?v=MCodPnPq4Vs
+- [BanG Dream! MyGO!!!!! // Ave Mujica] OP2 「Vertigo」Ave Mujica → BanG Dream Channel☆ https://www.youtube.com/watch?v=CU5bdmRgp0o
+- [ふつつかな悪女ではございますが～雛宮蝶鼠とりかえ伝～ 第2クール] ED2 「炎舞」五鳥蓮 → TOHO animation https://www.youtube.com/watch?v=qtIKkR-RIm4
+- [マッシュル-MASHLE- 三魔対争神覚者最終試験編] OP1 「I'm not the Villain」HANA → アニプレックス チャンネル https://www.youtube.com/watch?v=23IGCk5eR1w
+- [マッシュル-MASHLE- 三魔対争神覚者最終試験編] ED1 「Gu-Pan」ピラフ星人 → アニプレックス チャンネル https://www.youtube.com/watch?v=23IGCk5eR1w
+- [マリッジトキシン 第2期] ED1 「GEL」NAQT VANE → NAQT VANE https://www.youtube.com/watch?v=NlRNM43vqEQ
+- [メラ×デス 死神と僕の異常な恋] ED1 「しぬくらいに」Kvi Baba → 【モンスト】ストライクワールド公式 https://www.youtube.com/watch?v=viFbNCcP2hM
+- [アオアシ Season2 第2クール] OP1 「Fortress Defense」10-FEET → 10-FEET https://www.youtube.com/watch?v=0UkBt-sWyM4
+- [アオアシ Season2 第2クール] ED1 「トライアングル」ヒグチアイ → ShoProアニメチャンネル https://www.youtube.com/watch?v=lH7j2J7eSgQ
+- [薬屋のひとりごと 第3期 第2クール] OP1 「雲を抜け風下へ私だけ」ヨルシカ → ヨルシカ / n-buna Official https://www.youtube.com/watch?v=J5-NUv2fNtk
+- [薬屋のひとりごと 第3期 第2クール] ED1 「AIYOU」Eve → Eve https://www.youtube.com/watch?v=2rhLKnWCo6Y
+- [桃源暗鬼 ～日光・華厳の滝編～ 第2クール] OP1 「BACKLASH」Hiromitsu Kitayama → Hiromitsu Kitayama https://www.youtube.com/watch?v=QWY9TDnIJg8
+- [桃源暗鬼 ～日光・華厳の滝編～ 第2クール] ED1 「手と手」TRACK15 → 『桃源暗鬼』プロジェクト公式チャンネル https://www.youtube.com/watch?v=yI3PSYmU8ig
+
 ## 2026-12-18
 
 ### 新規アニメ (2 件)
