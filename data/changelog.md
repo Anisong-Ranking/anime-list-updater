@@ -1,5 +1,12 @@
 # 更新履歴
 
+## 2026-12-29
+
+### 新規YouTube動画発見 (3 件)
+- [黒岩メダカに私の可愛いが通じない Season2] OP1 「メチャチュウ!!」HIMEHINA → HIMEHINA Channel https://www.youtube.com/watch?v=hgvIq8Vb0io
+- [スピリットサークル] ED1 「此処がどんな世界でも」永瀬アンナ → TWIN ENGINE https://www.youtube.com/watch?v=lVKP0JqRi9E
+- [ラーメン赤猫 其の二] ED1 「Akari.」Hana Hope → GOOD SMILE CHANNEL https://www.youtube.com/watch?v=eqGNJ8Mi9qs
+
 ## 2026-12-26
 
 ### 新規アニメ (4 件)
