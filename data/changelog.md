@@ -1,5 +1,13 @@
 # 更新履歴
 
+## 2026-12-31
+
+### 新規YouTube動画発見 (4 件)
+- [真･侍伝 YAIBA 第2期 かぐや編] OP1 「CHASE!」CHiCO with HoneyWorks → ShoProアニメチャンネル https://www.youtube.com/watch?v=ry28blMedCo
+- [姫騎士様のヒモ] ED1 「偽花」sajou no hana → sajou no hana Official Channel https://www.youtube.com/watch?v=uf76bJBzqEQ
+- [ワンパンマン 第3期 第2クール] OP2 「Never Done～最強VS最恐～」JAM Project → JAM Project Official Channel https://www.youtube.com/watch?v=rPpyo9N6tTs
+- [幼稚園WARS] OP1 「ビバヤタラメッタ」Ado → adotaka oneokrock https://www.youtube.com/watch?v=7XFPOJ263M0
+
 ## 2026-12-30
 
 ### 新規アニメ (1 件)
