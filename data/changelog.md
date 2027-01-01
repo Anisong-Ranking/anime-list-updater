@@ -1,5 +1,10 @@
 # 更新履歴
 
+## 2027-01-01
+
+### 新規YouTube動画発見 (1 件)
+- [異世界道楽に飽きたら] OP1 「G・U・M」BREIMEN → BREIMEN _Channel https://www.youtube.com/watch?v=g3QegKSumQA
+
 ## 2026-12-31
 
 ### 新規YouTube動画発見 (4 件)
