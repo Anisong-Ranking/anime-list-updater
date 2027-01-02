@@ -1,5 +1,14 @@
 # 更新履歴
 
+## 2027-01-02
+
+### 新規YouTube動画発見 (5 件)
+- [黒岩メダカに私の可愛いが通じない Season2] ED1 「初恋のディストーション」Straight Angeli → Straight Angeli https://www.youtube.com/watch?v=Z8ns2fkQrIM
+- [猫と竜 第2期] ED1 「めざめ」KI_EN → KI_EN https://www.youtube.com/watch?v=2CILJjfSSHQ
+- [BanG Dream! MyGO!!!!! // Ave Mujica] OP2 「Vertigo」Ave Mujica → BanG Dream Channel☆ https://www.youtube.com/watch?v=CU5bdmRgp0o
+- [悠久の愚者アズリーの、賢者のすゝめ] ED1 「ミライノビジョン」ARCANA PROJECT → ARCANA PROJECT Official Channel https://www.youtube.com/watch?v=d8igJk3BMsw
+- [放課後のアイドルには秘密がある] ED1 「なりたいわたし」藍色インパルス → StarryCube 公式チャンネル https://www.youtube.com/watch?v=szXRPuwvSpA
+
 ## 2027-01-01
 
 ### 新規YouTube動画発見 (1 件)
