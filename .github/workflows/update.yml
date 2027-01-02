@@ -84,7 +84,7 @@ jobs:
         run: |
           set -e
           mkdir -p /tmp/webroot/data /tmp/tools
-          REPO="kageug/flask-anisong-ranking-app"
+          REPO="Anisong-Ranking/flask-anisong-ranking-app"
           # 台帳と pending.py を contents API(raw) で取得。失敗しても続行(台帳空=全件を残として扱う)。
           fetch() {  # $1=repo path  $2=dest
             curl -fsSL -H "Accept: application/vnd.github.raw" \
